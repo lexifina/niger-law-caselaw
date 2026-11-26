@@ -5,4 +5,8 @@ Source dataset: "OHADA CCJA Court Decisions Corpus", Maathis-com, https://huggin
 licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only,
 summaries, headnotes and commentary removed, split one file per decision.
 
+Two arrêts of the Cour constitutionnelle (04/09/CC/MC of 2009-11-24; 04/CC/MC of 2020-06-15) are copies of the PDFs
+that ConstitutionNet (International IDEA, https://constitutionnet.org) and AHJUCAF (https://www.ahjucaf.org) host; both
+publish them openly without stated licence terms, and the texts are official judicial texts (as above).
+
 Lexifina's own contributions (file layout, commit metadata): CC0 1.0.
