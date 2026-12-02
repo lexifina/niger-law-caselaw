@@ -1,4 +1,4 @@
-# Niger : décisions de justice (privé)
+# Niger : décisions de justice
 
 Décisions de justice relatives au Niger, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md` (ou
 `<date>-<arret|avis>-<numéro>.md`). Un commit par décision, daté à midi (Africa/Niamey) du jour de la décision ;
